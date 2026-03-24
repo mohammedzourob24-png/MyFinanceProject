@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0a0f0b"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="💸"
+        android:textSize="48sp"
+        android:gravity="center"
+        android:background="@drawable/bg_logo_circle"
+        android:elevation="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BudgetBuddy"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#4ade80"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PERSONAL FINANCE MANAGER"
+        android:textSize="11sp"
+        android:textColor="#15803d"
+        android:layout_marginTop="8dp"
+        android:letterSpacing="0.15" />
+
+    <ProgressBar
+        android:layout_width="80dp"
+        android:layout_height="4dp"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:indeterminate="true"
+        android:progressTint="#4ade80"
+        android:progressBackgroundTint="#243328"
+        android:layout_marginTop="48dp" />
+
+</LinearLayout>
